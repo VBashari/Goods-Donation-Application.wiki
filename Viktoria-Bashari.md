@@ -1,0 +1,19 @@
+# Week 2
+This week, I dove deeper into the functionalities of the entities based on our service's motive of promoting a circular economy through communal interactivity. Having researched the existing competition, I put forth these details:
+* Ensuring a distinction between listings and their feeds based on user type and product category (food-based or not, which require additional attributes for safety)
+* Individuals' contact with a listing: in case of an individual's listing it's done through in-app messaging to foster community, while for business listings, a digital receipt is generated to ensure safety and trust
+* Aiding in building safety in the service by allowing users to rate each-other, allowing for dangerous activity/individuals to be reported
+* Enabling transparency and goodwill from businesses, by pushing for a heavy-discount based price and charity contributions built in the revenue stream
+* Extending charities' reach by implementing volunteer work offerings
+* Incentivizing user participation by generating donation records for tax write-offs 
+
+Noting these and the following decisions of the group, I divided the initial workflow of the service description and main functionalities between myself and Lorna respectively.
+
+# Week 1
+Starting off the first meeting, I put forth my suggestions for the project, which consisted of two ideas:
+* Food Bank Donation Service
+  * Application that would facilitate the connection between food banks, suppliers (grocery stores, local farmers, etc.), and individuals. Food banks would have the ability to keep track of their current stock, make public listings regarding products they require, and accept donations through the app. Suppliers and individuals would be able to see listings by their local organizations, and be able to offer their products.
+* Marketing Management System
+  * Software that would simplify and unite the marketing efforts of a business into a single environment, allowing them to schedule social media posts, set up automated email campaigns, showcase analytics of their in-app marketing endeavours, etc.
+
+As the group started honing in on the donation service proposal, I expanded on the suggestions regarding the relationships between the user types based on each of their motives (societal contribution for individuals, monetary gain for businesses, increasing awareness and trust for charities). Based on these ideas, we built the core design of the service.
