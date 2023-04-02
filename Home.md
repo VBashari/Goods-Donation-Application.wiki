@@ -1,13 +1,13 @@
 # Week 3
 We decided to continue our work by focusing directly on the application users, their needs and possible actions, as it forms the base for our application’s development, and any additions and modifications will reflect on the service’s subsequent requirements. The division of work was decided among the group members as follows:
-* Viktoria developing the user characteristics
+* Viktoria developing the user characteristics and the functional requirements: <br />
+  User characteristics: https://docs.google.com/document/d/1Kmlz73zhIakfonP7E91PuuJ4vj8AsmrcIXpxVu_XuAY/edit#bookmark=id.i1qsfvinrfw6 <br />
+  Functional requirements: https://docs.google.com/document/d/1Kmlz73zhIakfonP7E91PuuJ4vj8AsmrcIXpxVu_XuAY/edit#bookmark=id.ct254p8z6yx0
   * The group had an open discussion regarding the user profiles, ending with the decision to append another user class for more technical management actions required, such as user reports handling
 * Arbi & Henrid working together on the user scenarios and use cases
 * David producing the data-flow diagrams
 * Kristian working on the product description & product context
-* Lorna writing the purpose and scope of the documentation specification
-
-Given the close association with the user characteristics, Viktoria also worked on the functional requirements of the service, with input from the other members regarding specifications. <br />
+* Lorna writing the purpose and scope of the documentation specification: https://docs.google.com/document/d/1Kmlz73zhIakfonP7E91PuuJ4vj8AsmrcIXpxVu_XuAY/edit#bookmark=id.yp7xix39sd6r
 
 # Week 2
 We developed a more precise idea of the application by detailing the functionalities it offers. Based on the general proposal of last week, the flow of the service was decided as follows:
