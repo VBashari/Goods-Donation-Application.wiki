@@ -1,3 +1,10 @@
+# Week 3
+I defined the next set of tasks to accomplish, focusing around the requirements closely associated with user specification and elaboration. I selected the user requirements, however given the close association, I also worked on the functional requirements. <br />
+* User characteristics: https://docs.google.com/document/d/1Kmlz73zhIakfonP7E91PuuJ4vj8AsmrcIXpxVu_XuAY/edit#bookmark=id.i1qsfvinrfw6 
+* Functional requirements: https://docs.google.com/document/d/1Kmlz73zhIakfonP7E91PuuJ4vj8AsmrcIXpxVu_XuAY/edit#bookmark=id.ct254p8z6yx0 
+
+With consideration from other group members, I expanded the user base to include an administrator for application regulation. After completing my tasks, Lorna and I analysed her work regarding the scope of the specification.
+
 # Week 2
 This week, I dove deeper into the functionalities of the entities based on our service's motive of promoting a circular economy through communal interactivity. Having researched the existing competition, I put forth these details:
 * Ensuring a distinction between listings and their feeds based on user type and product category (food-based or not, which require additional attributes for safety)
