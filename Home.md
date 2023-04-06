@@ -6,6 +6,7 @@ We decided to continue our work by focusing directly on the application users, t
   * The group had an open discussion regarding the user profiles, ending with the decision to append another user class for more technical management actions required, such as user reports handling
 * Arbi & Henrid working together on the user scenarios and use cases
 * David producing the data-flow diagrams
+  * The group reviewed the draft, gave suggestions and expanded on certain aspects. The draft will be revised in accordance to these accepted ideas.
 * Kristian working on the product description & product context
 * Lorna writing the purpose and scope of the documentation specification: https://docs.google.com/document/d/1Kmlz73zhIakfonP7E91PuuJ4vj8AsmrcIXpxVu_XuAY/edit#bookmark=id.yp7xix39sd6r
 
