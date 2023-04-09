@@ -1,3 +1,9 @@
+# Week 4
+This week, after distributing tasks, I worked on the user scenarios (https://docs.google.com/document/d/1Kmlz73zhIakfonP7E91PuuJ4vj8AsmrcIXpxVu_XuAY/edit#bookmark=id.mfuygtojkihv).<br /> 
+During development, I discussed with the group members details that I had noticed missing from the requirements. I updated the functional requirements to properly reflect changes and additions approved.
+
+Analyzed the work of Kristian, and gave suggestions regarding the clarification of the relationships and associations between the entities. Discussed with Servi and Arbi their respective works, handed them pointers on refining their work, and guided them on where to continue.
+
 # Week 3
 I defined the next set of tasks to accomplish, focusing around the requirements closely associated with user specification and elaboration. I selected the user requirements, however given the close association, I also worked on the functional requirements. <br />
 * User characteristics: https://docs.google.com/document/d/1Kmlz73zhIakfonP7E91PuuJ4vj8AsmrcIXpxVu_XuAY/edit#bookmark=id.i1qsfvinrfw6 
