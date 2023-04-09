@@ -1,3 +1,15 @@
+# Week 4
+This week, the workload was divided between diagram- and non-diagram-related tasks in accordance to the Chapter 1 and Chapter 2 specifications.
+Task were distributed as below:
+* Kristian developed the ERD (https://github.com/VBashari/Goods-Donation-Application/blob/master/Diagrams/ERD_Final.png)
+  * Initial draft was analyzed and refined by expanding on the structure of the entities, including missing units, and appending needed attributes. <br />(Initial draft: https://github.com/VBashari/Goods-Donation-Application/blob/master/Diagrams/Drafts/ERD_Draft.png)
+* David wrote the software assumptions. (https://docs.google.com/document/d/1Kmlz73zhIakfonP7E91PuuJ4vj8AsmrcIXpxVu_XuAY/edit#bookmark=id.gi4ib8nrc99h)
+* Arbi wrote the constraints and dependencies
+* Lorna developed the state diagrams.
+* Servi developed the activity diagrams.
+* Viktoria wrote the user scenarios. (https://docs.google.com/document/d/1Kmlz73zhIakfonP7E91PuuJ4vj8AsmrcIXpxVu_XuAY/edit#bookmark=id.mfuygtojkihv) 
+  * Functional requirements were updated to reflect any required operational details found during analysis.
+
 # Week 3
 We decided to continue our work by focusing directly on the application users, their needs and possible actions, as it forms the base for our application’s development, and any additions and modifications will reflect on the service’s subsequent requirements. The division of work was decided among the group members as follows:
 * Viktoria developing the user characteristics and the functional requirements: <br />
