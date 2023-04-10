@@ -2,7 +2,7 @@
 This week, after distributing tasks, I worked on the user scenarios (https://docs.google.com/document/d/1Kmlz73zhIakfonP7E91PuuJ4vj8AsmrcIXpxVu_XuAY/edit#bookmark=id.mfuygtojkihv).<br /> 
 During development, I discussed with the group members details that I had noticed missing from the requirements. I updated the functional requirements to properly reflect changes and additions approved.
 
-Additionally, I analysed the work of Kristian, and gave suggestions regarding the clarification of the relationships and associations between the entities, I discussed with Servi his diagrams, and guided him on where to continue, and worked alongside Kristian to refine Arbi's work.
+Additionally, I analysed the work of Kristian and gave suggestions regarding the clarification of the relationships and associations between the entities, I discussed with Servi and Lorna their respective diagrams and guided them on where to continue, and worked alongside Kristian to refine Arbi's work.
 
 # Week 3
 I defined the next set of tasks to accomplish, focusing around the requirements closely associated with user specification and elaboration. I selected the user requirements, however given the close association, I also worked on the functional requirements. <br />
