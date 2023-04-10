@@ -5,8 +5,8 @@ Task were distributed as below:
   * Initial draft was analyzed and refined by expanding on the structure of the entities, including missing units, and appending needed attributes. <br />(Initial draft: https://github.com/VBashari/Goods-Donation-Application/blob/master/Diagrams/Drafts/ERD_Draft.png)
 * David wrote the software assumptions. (https://docs.google.com/document/d/1Kmlz73zhIakfonP7E91PuuJ4vj8AsmrcIXpxVu_XuAY/edit#bookmark=id.gi4ib8nrc99h)
 * Arbi, Viktoria, and Kristi wrote the constraints and dependencies (https://docs.google.com/document/d/1Kmlz73zhIakfonP7E91PuuJ4vj8AsmrcIXpxVu_XuAY/edit#bookmark=id.pcwdwwy041u9)
-* Lorna is developing the state diagrams.
-* Servi is developing the activity diagrams.
+* Lorna is developing the state diagrams. (https://docs.google.com/document/d/1Kmlz73zhIakfonP7E91PuuJ4vj8AsmrcIXpxVu_XuAY/edit#bookmark=id.myxx0shg0w4i)
+* Servi is developing the activity diagrams. (https://docs.google.com/document/d/1DPq9ZAdbVBqMp1H-uIdeNDxVIlA117C2MFgTj7JJm0Y/edit)
 * Viktoria wrote the user scenarios. (https://docs.google.com/document/d/1Kmlz73zhIakfonP7E91PuuJ4vj8AsmrcIXpxVu_XuAY/edit#bookmark=id.mfuygtojkihv) 
   * Functional requirements were updated to reflect any required operational details found during analysis.
 
