@@ -1,26 +1,25 @@
 # Week 4
 This week, the workload was divided between diagram- and non-diagram-related tasks in accordance to the Chapter 1 and Chapter 2 specifications.
 Task were distributed as below:
-* Kristian developed the ERD (https://github.com/VBashari/Goods-Donation-Application/blob/master/Diagrams/ERD_Final.png)
-  * Initial draft was analyzed and refined by expanding on the structure of the entities, including missing units, and appending needed attributes. <br />(Initial draft: https://github.com/VBashari/Goods-Donation-Application/blob/master/Diagrams/Drafts/ERD_Draft.png)
-* David wrote the software assumptions. (https://docs.google.com/document/d/1Kmlz73zhIakfonP7E91PuuJ4vj8AsmrcIXpxVu_XuAY/edit#bookmark=id.gi4ib8nrc99h)
-* Arbi, Viktoria, and Kristi wrote the constraints and dependencies (https://docs.google.com/document/d/1Kmlz73zhIakfonP7E91PuuJ4vj8AsmrcIXpxVu_XuAY/edit#bookmark=id.pcwdwwy041u9)
-* Lorna is developing the state diagrams. (https://docs.google.com/document/d/1Kmlz73zhIakfonP7E91PuuJ4vj8AsmrcIXpxVu_XuAY/edit#bookmark=id.myxx0shg0w4i)
-* Servi is developing the activity diagrams. (https://docs.google.com/document/d/1DPq9ZAdbVBqMp1H-uIdeNDxVIlA117C2MFgTj7JJm0Y/edit)
-* Viktoria wrote the user scenarios. (https://docs.google.com/document/d/1Kmlz73zhIakfonP7E91PuuJ4vj8AsmrcIXpxVu_XuAY/edit#bookmark=id.mfuygtojkihv) 
+* Kristian developed the [ERD diagram](https://github.com/VBashari/Goods-Donation-Application/blob/master/Diagrams/ERD_Final.png)
+  * [Initial draft](https://github.com/VBashari/Goods-Donation-Application/blob/master/Diagrams/Drafts/ERD_Draft.png) was analyzed and refined by expanding on the structure of the entities, including missing units, and appending needed attributes.
+* David wrote the software [assumptions](https://docs.google.com/document/d/1Kmlz73zhIakfonP7E91PuuJ4vj8AsmrcIXpxVu_XuAY/edit#bookmark=id.gi4ib8nrc99h)
+* Arbi wrote the [constraints and dependencies](https://docs.google.com/document/d/1Kmlz73zhIakfonP7E91PuuJ4vj8AsmrcIXpxVu_XuAY/edit#bookmark=id.pcwdwwy041u9)
+  * Viktoria and Kristi developed and refined the draft further.
+* Lorna is developing the [state diagrams](https://docs.google.com/document/d/1Kmlz73zhIakfonP7E91PuuJ4vj8AsmrcIXpxVu_XuAY/edit#bookmark=id.myxx0shg0w4i)
+* Servi is developing the [activity diagrams](https://docs.google.com/document/d/1DPq9ZAdbVBqMp1H-uIdeNDxVIlA117C2MFgTj7JJm0Y/edit)
+* Viktoria wrote the [user scenarios](https://docs.google.com/document/d/1Kmlz73zhIakfonP7E91PuuJ4vj8AsmrcIXpxVu_XuAY/edit#bookmark=id.mfuygtojkihv) 
   * Functional requirements were updated to reflect any required operational details found during analysis.
 
 # Week 3
 We decided to continue our work by focusing directly on the application users, their needs and possible actions, as it forms the base for our application’s development, and any additions and modifications will reflect on the service’s subsequent requirements. The division of work was decided among the group members as follows:
-* Viktoria developing the user characteristics and the functional requirements: <br />
-  User characteristics: https://docs.google.com/document/d/1Kmlz73zhIakfonP7E91PuuJ4vj8AsmrcIXpxVu_XuAY/edit#bookmark=id.i1qsfvinrfw6 <br />
-  Functional requirements: https://docs.google.com/document/d/1Kmlz73zhIakfonP7E91PuuJ4vj8AsmrcIXpxVu_XuAY/edit#bookmark=id.ct254p8z6yx0
+* Viktoria developing the [user characteristics](https://docs.google.com/document/d/1Kmlz73zhIakfonP7E91PuuJ4vj8AsmrcIXpxVu_XuAY/edit#bookmark=id.i1qsfvinrfw6) and the [functional requirements](https://docs.google.com/document/d/1Kmlz73zhIakfonP7E91PuuJ4vj8AsmrcIXpxVu_XuAY/edit#bookmark=id.ct254p8z6yx0)
   * The group had an open discussion regarding the user profiles, ending with the decision to append another user class for more technical management actions required, such as user reports handling
 * Arbi & Henrid working together on the user scenarios and use cases
 * David producing the data-flow diagrams
   * The group reviewed the draft, gave suggestions and expanded on certain aspects. The draft will be revised in accordance to these accepted ideas.
 * Kristian working on the product description & product context
-* Lorna writing the purpose and scope of the documentation specification: https://docs.google.com/document/d/1Kmlz73zhIakfonP7E91PuuJ4vj8AsmrcIXpxVu_XuAY/edit#bookmark=id.yp7xix39sd6r
+* Lorna writing the purpose and scope of the [documentation specification](https://docs.google.com/document/d/1Kmlz73zhIakfonP7E91PuuJ4vj8AsmrcIXpxVu_XuAY/edit#bookmark=id.yp7xix39sd6r)
 
 # Week 2
 We developed a more precise idea of the application by detailing the functionalities it offers. Based on the general proposal of last week, the flow of the service was decided as follows:
