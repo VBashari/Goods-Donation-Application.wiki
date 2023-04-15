@@ -1,8 +1,15 @@
+# Week 5
+We were tasked with the use case, activity, and state diagrams.
+* Kristian and Arbi worked on the [use case diagrams]()
+* Lorna and David developed the [state diagrams]()
+* Servi, Henrid, and Viktoria worked together on [activity diagrams]()
+* Viktoria developed the [use case specifications]()
+
 # Week 4
 This week, the workload was divided between diagram- and non-diagram-related tasks in accordance to the Chapter 1 and Chapter 2 specifications.
 Task were distributed as below:
-* Kristian developed the [ERD diagram](https://github.com/VBashari/Goods-Donation-Application/blob/master/Diagrams/ERD_Final.png)
-  * [Initial draft](https://github.com/VBashari/Goods-Donation-Application/blob/master/Diagrams/Drafts/ERD_Draft.png) was analyzed and refined by expanding on the structure of the entities, including missing units, and appending needed attributes.
+* Kristian developed the [ERD diagram]()
+  * [Initial draft]() was analyzed and refined by expanding on the structure of the entities, including missing units, and appending needed attributes.
 * David wrote the software [assumptions](https://docs.google.com/document/d/1Kmlz73zhIakfonP7E91PuuJ4vj8AsmrcIXpxVu_XuAY/edit#bookmark=id.gi4ib8nrc99h)
 * Arbi wrote the [constraints and dependencies](https://docs.google.com/document/d/1Kmlz73zhIakfonP7E91PuuJ4vj8AsmrcIXpxVu_XuAY/edit#bookmark=id.pcwdwwy041u9)
   * Viktoria and Kristi developed and refined the draft further.
