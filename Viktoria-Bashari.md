@@ -1,6 +1,9 @@
 # Week 5
-I developed a part of the [activity diagrams](), mainly focusing on the business and charity manager activities. Additionally, I also worked on the use case specification tables.
-Afterwards, I helped Kristian refine his diagrams, guided Henrid and Servi on the actions in their activity diagrams.
+In the beginning of the week, I developed a visual overview of the application functionalities separated by user types to aid everyone in the making of their diagrams. <br>
+I developed a part of the [activity diagrams](https://github.com/VBashari/Goods-Donation-Application/tree/master/Diagrams/Activity_diagrams), mainly focusing on the business and charity manager activities. Additionally, I also worked on the [use case specification tables](https://docs.google.com/document/d/1Kmlz73zhIakfonP7E91PuuJ4vj8AsmrcIXpxVu_XuAY/edit#bookmark=id.ed075pwzudws).
+
+
+Afterwards, I helped Kristian refine his diagrams, guided Henrid and Servi on the actions in their activity diagrams, and clarified certain details in the diagrams of Lorna and David.
 
 # Week 4
 This week, after distributing tasks, I worked on the [user scenarios](https://docs.google.com/document/d/1Kmlz73zhIakfonP7E91PuuJ4vj8AsmrcIXpxVu_XuAY/edit#bookmark=id.mfuygtojkihv). During development, I discussed with the group members details that I had noticed missing from the requirements. I updated the functional requirements to properly reflect changes and additions approved.
