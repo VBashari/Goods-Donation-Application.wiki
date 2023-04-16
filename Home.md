@@ -1,15 +1,21 @@
 # Week 5
-We were tasked with the use case, activity, and state diagrams.
-* Kristian and Arbi worked on the [use case diagrams]()
+In preparation for the use case, activity, and state diagrams we were tasked on this week, the group performed an overview of the functional requirements as a reminder of the possible functionalities, to keep all members on track with the added changes from last week, and in order to work through any questions.
+* Kristian and Arbi designed the [use case diagrams](https://github.com/VBashari/Goods-Donation-Application/tree/master/Diagrams/Use%20case%20diagrams)
+
+
 * Lorna and David developed the [state diagrams]()
-* Servi, Henrid, and Viktoria worked together on [activity diagrams]()
-* Viktoria developed the [use case specifications]()
+* Servi, Henrid, and Viktoria worked together on [activity diagrams](https://github.com/VBashari/Goods-Donation-Application/tree/master/Diagrams/Activity_diagrams)
+* Viktoria developed the [use case specifications](https://docs.google.com/document/d/1Kmlz73zhIakfonP7E91PuuJ4vj8AsmrcIXpxVu_XuAY/edit#bookmark=id.ed075pwzudws) based on the use cases
+
+All the diagrams underwent through multiple rounds of discussions and refinement with input from all members.
 
 # Week 4
 This week, the workload was divided between diagram- and non-diagram-related tasks in accordance to the Chapter 1 and Chapter 2 specifications.
 Task were distributed as below:
-* Kristian developed the [ERD diagram]()
-  * [Initial draft]() was analyzed and refined by expanding on the structure of the entities, including missing units, and appending needed attributes.
+* Kristian developed the [ERD diagram](https://github.com/VBashari/Goods-Donation-Application/blob/master/Diagrams/ERD/ERD%20Final.png)
+
+
+  * [Initial draft](https://github.com/VBashari/Goods-Donation-Application/blob/master/Diagrams/ERD/ERD_Draft.png) was analyzed and refined by expanding on the structure of the entities, including missing units, and appending needed attributes.
 * David wrote the software [assumptions](https://docs.google.com/document/d/1Kmlz73zhIakfonP7E91PuuJ4vj8AsmrcIXpxVu_XuAY/edit#bookmark=id.gi4ib8nrc99h)
 * Arbi wrote the [constraints and dependencies](https://docs.google.com/document/d/1Kmlz73zhIakfonP7E91PuuJ4vj8AsmrcIXpxVu_XuAY/edit#bookmark=id.pcwdwwy041u9)
   * Viktoria and Kristi developed and refined the draft further.
@@ -21,6 +27,8 @@ Task were distributed as below:
 # Week 3
 We decided to continue our work by focusing directly on the application users, their needs and possible actions, as it forms the base for our application’s development, and any additions and modifications will reflect on the service’s subsequent requirements. The division of work was decided among the group members as follows:
 * Viktoria developing the [user characteristics](https://docs.google.com/document/d/1Kmlz73zhIakfonP7E91PuuJ4vj8AsmrcIXpxVu_XuAY/edit#bookmark=id.i1qsfvinrfw6) and the [functional requirements](https://docs.google.com/document/d/1Kmlz73zhIakfonP7E91PuuJ4vj8AsmrcIXpxVu_XuAY/edit#bookmark=id.ct254p8z6yx0)
+
+
   * The group had an open discussion regarding the user profiles, ending with the decision to append another user class for more technical management actions required, such as user reports handling
 * Arbi & Henrid working together on the user scenarios and use cases
 * David producing the data-flow diagrams
