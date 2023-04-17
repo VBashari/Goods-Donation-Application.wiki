@@ -3,7 +3,7 @@ In preparation for the use case, activity, and state diagrams we were tasked on 
 * Kristian and Arbi designed the [use case diagrams](https://github.com/VBashari/Goods-Donation-Application/tree/master/Diagrams/Use%20case%20diagrams)
 
 
-* Lorna and David developed the [state diagrams]()
+* Lorna and David developed the [state diagrams](https://github.com/VBashari/Goods-Donation-Application/tree/master/Diagrams/State%20Diagrams)
 * Servi, Henrid, and Viktoria worked together on [activity diagrams](https://github.com/VBashari/Goods-Donation-Application/tree/master/Diagrams/Activity_diagrams)
 * Viktoria developed the [use case specifications](https://docs.google.com/document/d/1Kmlz73zhIakfonP7E91PuuJ4vj8AsmrcIXpxVu_XuAY/edit#bookmark=id.ed075pwzudws) based on the use cases
 
