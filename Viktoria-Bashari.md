@@ -1,3 +1,9 @@
+# Week 7
+I conferred with Servi regarding his activity diagrams and what changes needed to be implemented after receiving feedback from the professor. In conjunction with this, I modelled [additional state diagrams](https://github.com/VBashari/Goods-Donation-Application/tree/master/Diagrams/State%20Diagrams), specifically expanded diagrams regarding operations with substantial and critical state changes.
+
+# Week 6
+No tasks were accomplished this week in lieu of midterms.
+
 # Week 5
 In the beginning of the week, I developed a visual overview of the application functionalities separated by user types to aid everyone in the making of their diagrams. <br>
 I developed a part of the [activity diagrams](https://github.com/VBashari/Goods-Donation-Application/tree/master/Diagrams/Activity_diagrams), mainly focusing on the business and charity manager activities. Additionally, I also worked on the [use case specification tables](https://docs.google.com/document/d/1Kmlz73zhIakfonP7E91PuuJ4vj8AsmrcIXpxVu_XuAY/edit#bookmark=id.ed075pwzudws).
