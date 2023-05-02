@@ -1,3 +1,13 @@
+# Week 7
+Previous work was updated to conform with the professor's feedback.
+* Servi made the appropriate changes to the activity diagrams, and modified the log in diagrams.
+
+
+* Viktoria created expanded state diagrams.
+
+# Week 6
+Tasks have been put on hold in preparation for the midterms.
+
 # Week 5
 In preparation for the use case, activity, and state diagrams we were tasked on this week, the group performed an overview of the functional requirements as a reminder of the possible functionalities, to keep all members on track with the added changes from last week, and in order to work through any questions.
 * Kristian and Arbi designed the [use case diagrams](https://github.com/VBashari/Goods-Donation-Application/tree/master/Diagrams/Use%20case%20diagrams)
