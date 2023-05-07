@@ -3,7 +3,7 @@ Previous work was updated to conform with the professor's feedback.
 * Servi made the appropriate changes to the [activity diagrams](https://github.com/VBashari/Goods-Donation-Application/tree/master/Diagrams/Activity%20diagrams), and modified the log in diagrams.
 
 
-* Viktoria created [expanded state diagrams](https://github.com/VBashari/Goods-Donation-Application/tree/master/Diagrams/State%20Diagrams).
+* Viktoria extrapolated activities from the state diagrams to create [expanded state diagrams](https://github.com/VBashari/Goods-Donation-Application/tree/master/Diagrams/State%20Diagrams).
 
 # Week 6
 Tasks have been put on hold in preparation for the midterms.
