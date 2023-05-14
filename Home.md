@@ -1,5 +1,7 @@
 # Week 8
-We finalized the expanded state diagrams by refining their perspectives based on the actors involved, and started preparing for next week's workload regarding the next group of diagrams. <br />
+We finalized the expanded state diagrams by refining their perspectives based on the actors involved, and started preparing for next week's workload regarding the next group of diagrams.
+
+
 For this, the general outline of activities to be designed was noted to guarantee the groups working on the collaboration and sequence diagrams are in sync and their work accurately reflects each-other's.
 * Servi designed the final revision to the state diagrams. 
 
