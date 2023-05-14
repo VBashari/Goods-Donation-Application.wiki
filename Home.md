@@ -1,3 +1,13 @@
+# Week 8
+We finalized the expanded state diagrams by refining their perspectives based on the actors involved, and started preparing for next week's workload regarding the next group of diagrams. <br />
+For this, the general outline of activities to be designed was noted to guarantee the groups working on the collaboration and sequence diagrams are in sync and their work accurately reflects each-other's.
+* Servi designed the final revision to the state diagrams. 
+
+
+* Arbi and Henrid worked on the class diagrams. 
+* Kristian and Lorna designed the sequence diagrams. 
+* David and Viktoria created the collaboration diagrams.
+
 # Week 7
 Previous work was updated to conform with the professor's feedback.
 * Servi made the appropriate changes to the [activity diagrams](https://github.com/VBashari/Goods-Donation-Application/tree/master/Diagrams/Activity%20diagrams), and modified the log in diagrams.
