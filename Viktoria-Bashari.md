@@ -1,3 +1,8 @@
+# Week 8
+I had another discussion with Servi regarding the state diagrams and finalizing them with the remarks appointed by the professor. 
+
+After dividing the workload for the week, I noted down a list of the general list of the activities the diagrams to be designed are going to focus on, with the purpose of them accurately reflecting one-another.
+
 # Week 7
 I conferred with Servi regarding his activity diagrams and what changes needed to be implemented after receiving feedback from the professor. In conjunction with this, I modelled [additional state diagrams](https://github.com/VBashari/Goods-Donation-Application/tree/master/Diagrams/State%20Diagrams), specifically expanded diagrams regarding operations with substantial and critical state changes.
 
