@@ -1,3 +1,6 @@
+# Week 9
+I discussed with everyone their respective diagrams, pointing out particular needed structure fixes, and correlation changes in regards to the sequence-collaboration diagram pairs. These changes applied to my work, which required refinement to better reflect Kristi's diagrams.
+
 # Week 8
 I had another discussion with Servi regarding the state diagrams and finalizing them with the remarks appointed by the professor. 
 
