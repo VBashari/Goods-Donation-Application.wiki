@@ -1,3 +1,10 @@
+# Week 9
+We discussed and stated needed revisions of last week’s diagrams, particularly in relation to the sequence-collaboration pairs.
+* David and Viktoria refined their respective collaboration diagrams.
+
+
+* Kristian and Lorna implemented changes to certain sequence diagrams.
+
 # Week 8
 We finalized the expanded state diagrams by refining their perspectives based on the actors involved, and started preparing for next week's workload regarding the next group of diagrams.
 
