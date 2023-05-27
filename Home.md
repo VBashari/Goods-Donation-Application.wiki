@@ -1,3 +1,13 @@
+# Week 10
+The group worked on the finishing touches of the sequence and collaboration diagrams based on the input from the professor, and we divided the workload regarding chapter 3's requirements.
+* Viktoria and Kristian finalized the sequence and communication diagrams.
+
+
+* Kristian worked on product requirements.
+* David and Lorna jointly wrote the external requirements.
+* Servi and Henrid worked on the organizational requirements.
+
+
 # Week 9
 We discussed and stated needed revisions of last week’s diagrams, particularly in relation to the sequence-collaboration pairs.
 * David and Viktoria refined their respective collaboration diagrams.
@@ -13,9 +23,9 @@ For this, the general outline of activities to be designed was noted to guarante
 * Servi designed the final revision to the state diagrams. 
 
 
-* Arbi and Henrid worked on the class diagrams. 
-* Kristian and Lorna designed the sequence diagrams. 
-* David and Viktoria created the collaboration diagrams.
+* Arbi and Henrid worked on the [class diagram](https://github.com/VBashari/Goods-Donation-Application/blob/master/Diagrams/Class%20diagram.png). 
+* Kristian and Lorna designed the [sequence diagrams](https://github.com/VBashari/Goods-Donation-Application/tree/master/Diagrams/Sequence%20diagrams). 
+* David and Viktoria created the [collaboration diagrams](https://github.com/VBashari/Goods-Donation-Application/tree/master/Diagrams/Communication%20diagrams).
 
 # Week 7
 Previous work was updated to conform with the professor's feedback.
