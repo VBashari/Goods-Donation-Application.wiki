@@ -3,9 +3,10 @@ The group worked on the finishing touches of the sequence and collaboration diag
 * Viktoria and Kristian finalized the sequence and communication diagrams.
 
 
-* Kristian worked on product requirements.
-* David and Lorna jointly wrote the external requirements.
-* Servi and Henrid worked on the organizational requirements.
+* Viktoria worked on the [domain requirements](https://docs.google.com/document/d/1Kmlz73zhIakfonP7E91PuuJ4vj8AsmrcIXpxVu_XuAY/edit#bookmark=id.9g0wvbz4whd1).
+* Kristian worked on [product requirements](https://docs.google.com/document/d/1Kmlz73zhIakfonP7E91PuuJ4vj8AsmrcIXpxVu_XuAY/edit#bookmark=id.2zb13jgdyx22).
+* David and Lorna jointly wrote the [external requirements](https://docs.google.com/document/d/1Kmlz73zhIakfonP7E91PuuJ4vj8AsmrcIXpxVu_XuAY/edit#bookmark=id.y93shi15uoh8).
+* Servi and Henrid worked on the [organizational requirements](https://docs.google.com/document/d/1Kmlz73zhIakfonP7E91PuuJ4vj8AsmrcIXpxVu_XuAY/edit#bookmark=id.umza4j8rduz0).
 
 
 # Week 9
