@@ -8,6 +8,7 @@ The group worked on the finishing touches of the sequence and collaboration diag
 * David and Lorna jointly wrote the [external requirements](https://docs.google.com/document/d/1Kmlz73zhIakfonP7E91PuuJ4vj8AsmrcIXpxVu_XuAY/edit#bookmark=id.y93shi15uoh8).
 * Servi and Henrid worked on the [organizational requirements](https://docs.google.com/document/d/1Kmlz73zhIakfonP7E91PuuJ4vj8AsmrcIXpxVu_XuAY/edit#bookmark=id.umza4j8rduz0).
 
+Viktoria helped guide each group in their work.
 
 # Week 9
 We discussed and stated needed revisions of last week’s diagrams, particularly in relation to the sequence-collaboration pairs.
