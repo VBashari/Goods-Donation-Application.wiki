@@ -1,7 +1,7 @@
 # Week 10
 Based on the input from the professor, I worked alongside Kristian to add the last modifications to the sequence and communication diagrams. In the meantime, I divided the chapter 3 workload between the group members, myself taking on the domain requirements.
 
-Additionally, I helped Lorna and David in correcting and rewriting portions of their work, and guided Kristian and Servi on improvements of their individual tasks.
+Additionally, I helped Lorna and David in correcting and fine-tuning portions of their work, guided Kristian on improvements of his individual tasks, and reconfigured and rewrote Servi and Henrid's work.
 
 # Week 9
 I discussed with everyone their respective diagrams, pointing out particular needed structure fixes, and correlation changes in regards to the sequence-collaboration diagram pairs. These changes applied to my work, which required refinement to better reflect Kristi's diagrams.
