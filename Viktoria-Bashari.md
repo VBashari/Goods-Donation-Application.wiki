@@ -1,3 +1,6 @@
+# Week 11
+After dividing the tasks, started working on the second layer of the DFD diagrams. In the meantime, I guided the other members on corrections required on their respective diagrams.
+
 # Week 10
 Based on the input from the professor, I worked alongside Kristian to add the last modifications to the sequence and communication diagrams. In the meantime, I divided the chapter 3 workload between the group members, myself taking on the domain requirements.
 
