@@ -1,3 +1,11 @@
+# Week 11
+This week we talked about the last few finishing touches required for the sequence and class diagrams, and divided the last tasks regarding the diagrams between Arbi and Henrid, and David and I. I helped each correct and refine their respective work.
+* Viktoria & David worked on [DFD diagrams](https://github.com/VBashari/Goods-Donation-Application/tree/master/Diagrams/DFD)
+
+
+* Arbi and Henrid designed the [BPMN diagrams](https://github.com/VBashari/Goods-Donation-Application/tree/master/Diagrams/BPMN)
+* Kristian corrected the sequence and class diagrams
+
 # Week 10
 The group worked on the finishing touches of the sequence and collaboration diagrams based on the input from the professor, and we divided the workload regarding chapter 3's requirements.
 * Viktoria and Kristian finalized the sequence and communication diagrams.
