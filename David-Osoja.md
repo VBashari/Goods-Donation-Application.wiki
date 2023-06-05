@@ -4,7 +4,8 @@ This week I worked alongside Viktoria on the Data-flow diagrams, where I did lev
 
 # Week 10
 
-On week 10 we distributed the work on chapter 3's requirements while finalizing the collaboration and sequence diagrams. I worked with Lorna to write the external requirements.
+On week 10 we distributed the work on chapter 3's requirements while finalizing the collaboration and sequence diagrams. 
+I worked with Lorna to write the external requirements.
 
 # Week 9
 
@@ -16,7 +17,8 @@ While cross-referencing with the general list of the activities the diagrams are
 
 # Week 7
 
-After the midterms only minor changes were needed to be made to the project based on the professor's feedback. I was not assigned any tasks.
+After the midterms only minor changes were needed to be made to the project based on the professor's feedback. 
+I was not assigned any tasks.
 
 # Week 6
 
@@ -36,7 +38,7 @@ As we began to have a clear idea on how our application was going to work and in
 
 # Week 2
 
-I discussed with the group about the functionalities our application offers. As we had minor tasks this week, I was no assigned any work.
+I discussed with the group about the functionalities our application offers. As we had minor tasks this week, I was not assigned any work.
 
 # Week 1
 
